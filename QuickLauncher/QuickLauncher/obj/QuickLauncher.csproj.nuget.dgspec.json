@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\alexm\\Github\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj": {}
+    "C:\\Users\\alexm\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj": {}
   },
   "projects": {
-    "C:\\Users\\alexm\\Github\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj": {
+    "C:\\Users\\alexm\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\alexm\\Github\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj",
+        "projectUniqueName": "C:\\Users\\alexm\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj",
         "projectName": "QuickLauncher",
-        "projectPath": "C:\\Users\\alexm\\Github\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj",
+        "projectPath": "C:\\Users\\alexm\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj",
         "packagesPath": "C:\\Users\\alexm\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\alexm\\Github\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\obj\\",
+        "outputPath": "C:\\Users\\alexm\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -86,7 +86,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

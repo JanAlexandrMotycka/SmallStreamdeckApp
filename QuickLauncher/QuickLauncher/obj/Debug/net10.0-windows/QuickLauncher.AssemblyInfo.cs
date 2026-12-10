@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuickLauncher")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40726ec1d9864fed98925c3d1e9b4f1703db7f2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuickLauncher")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuickLauncher")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

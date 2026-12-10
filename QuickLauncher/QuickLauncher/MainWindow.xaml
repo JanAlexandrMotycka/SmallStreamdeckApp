@@ -6,14 +6,31 @@
         xmlns:local="clr-namespace:QuickLauncher"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <StackPanel Margin="20">
-        <Button Content="Open GitHub"
-            Click="OpenGitHub_Click"
-            Height="40"
-            Margin="0,0,0,10"/>
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBox x:Name="NameInput"
+                 Margin="0,0,0,5"
+                 ToolTip="Shortcut name"/>
 
-        <Button Content="Open Notepad"
-            Click="OpenNotepad_Click"
-            Height="40"/>
-    </StackPanel>
+            <TextBox x:Name="TargetInput"
+                 Margin="0,0,0,5"
+                 ToolTip="URL or executable path"/>
+
+            <ComboBox x:Name="TypeInput"
+                  SelectedIndex="0"
+                  Margin="0,0,0,10">
+                <ComboBoxItem Content="Website"/>
+                <ComboBoxItem Content="Application"/>
+            </ComboBox>
+
+            <Button Content="Add Shortcut"
+                Click="AddShortcut_Click"
+                Margin="0,0,0,15"/>
+            <Button Content="Save Changes"
+                Click="SaveChanges_Click"
+                Margin="0,0,0,10"/>
+
+            <WrapPanel x:Name="ShortcutPanel"/>
+        </StackPanel>
+    </Grid>
 </Window>

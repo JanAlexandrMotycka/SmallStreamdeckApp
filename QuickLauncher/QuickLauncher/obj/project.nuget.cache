@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dKWOy92kZ3g=",
+  "dgSpecHash": "Lqywdfgrq2A=",
   "success": true,
-  "projectFilePath": "C:\\Users\\alexm\\Github\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj",
+  "projectFilePath": "C:\\Users\\alexm\\SmallStreamdeckApp\\QuickLauncher\\QuickLauncher\\QuickLauncher.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\alexm\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\alexm\\.nuget\\packages\\microsoft.build\\17.7.2\\microsoft.build.17.7.2.nupkg.sha512",
